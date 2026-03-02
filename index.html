@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notre Histoire - Aminata ❤️</title>
+
+<style>
+body{
+margin:0;
+background:linear-gradient(135deg,#fce4ec,#f8bbd0);
+font-family:Georgia,serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.book{
+width:360px;
+height:540px;
+background:white;
+border-radius:15px;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+padding:30px;
+box-sizing:border-box;
+position:relative;
+overflow:hidden;
+}
+
+.page{
+display:none;
+animation:fade 0.6s ease;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+h1,h2{
+text-align:center;
+color:#ad1457;
+}
+
+p{
+text-align:center;
+line-height:1.7;
+font-size:15px;
+margin-top:20px;
+color:#444;
+}
+
+.buttons{
+position:absolute;
+bottom:20px;
+width:85%;
+display:flex;
+justify-content:space-between;
+}
+
+button{
+padding:8px 15px;
+border:none;
+background:#ad1457;
+color:white;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:#880e4f;
+}
+
+.rose{
+position:absolute;
+font-size:22px;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-50px);opacity:1;}
+100%{transform:translateY(600px);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="book">
+
+<div class="page" id="page1">
+<h1>Notre Histoire ❤️</h1>
+<h2>Aminata Diagne</h2>
+<p>Un livre écrit avec le cœur…</p>
+</div>
+
+<div class="page" id="page2">
+<h2>Notre Rencontre</h2>
+<p>On s’est rencontrés par hasard…  
+Comme si le destin s’était amusé à croiser nos chemins.  
+Je n’aurais jamais imaginé qu’un simple moment allait changer toute ma vie.</p>
+</div>
+
+<div class="page" id="page3">
+<h2>Ce Jour Là</h2>
+<p>Je ne savais pas encore que tu allais devenir  
+la femme la plus importante de mon existence.  
+Je ne savais pas que ton prénom allait résonner si fort dans mon cœur.</p>
+</div>
+
+<div class="page" id="page4">
+<h2>Ton Impact</h2>
+<p>Tu as transformé ma façon d’aimer.  
+Tu as changé ma façon de penser.  
+Tu as grandi en moi sans même forcer.</p>
+</div>
+
+<div class="page" id="page5">
+<h2>Ta Beauté</h2>
+<p>Tu es magnifique.  
+Pas seulement physiquement…  
+Mais dans ton âme, dans ta douceur, dans ta force.</p>
+</div>
+
+<div class="page" id="page6">
+<h2>Ton Sourire</h2>
+<p>Ton sourire est devenu mon refuge.  
+Quand tout devient lourd, il me suffit de penser à toi.</p>
+</div>
+
+<div class="page" id="page7">
+<h2>Mes Erreurs</h2>
+<p>Je sais que je n’ai pas toujours été parfait.  
+Je sais que mes mots, mes réactions,  
+ont parfois blessé celle que j’aime le plus.</p>
+</div>
+
+<div class="page" id="page8">
+<h2>Mes Excuses</h2>
+<p>Je te demande pardon sincèrement.  
+Pas par peur de te perdre…  
+mais parce que je reconnais mes torts.</p>
+</div>
+
+<div class="page" id="page9">
+<h2>Ma Responsabilité</h2>
+<p>Je prends la responsabilité de mes erreurs.  
+Je veux évoluer.  
+Je veux être un homme meilleur pour toi.</p>
+</div>
+
+<div class="page" id="page10">
+<h2>Ma Promesse</h2>
+<p>Je promets de faire des efforts.  
+De te respecter davantage.  
+De te protéger sans t’étouffer.</p>
+</div>
+
+<div class="page" id="page11">
+<h2>Mon Admiration</h2>
+<p>Tu es forte.  
+Intelligente.  
+Élégante.  
+Une femme rare.</p>
+</div>
+
+<div class="page" id="page12">
+<h2>Ma Fierté</h2>
+<p>Je suis fier de t’avoir dans ma vie.  
+Fier de marcher à tes côtés.</p>
+</div>
+
+<div class="page" id="page13">
+<h2>Mon Amour</h2>
+<p>Je t’aime profondément.  
+Intensément.  
+Sincèrement.</p>
+</div>
+
+<div class="page" id="page14">
+<h2>Mon Engagement</h2>
+<p>Je veux construire avec toi.  
+Je veux avancer avec toi.  
+Je veux grandir avec toi.</p>
+</div>
+
+<div class="page" id="page15">
+<h2>Mon Choix</h2>
+<p>Si c’était à refaire…  
+Je choisirais encore ce hasard.  
+Je te choisirais encore toi.</p>
+</div>
+
+<div class="page" id="page16">
+<h2>Pour Toujours</h2>
+<p>Je veux passer ma vie à te rappeler  
+à quel point tu es magnifique.</p>
+</div>
+
+<div class="page" id="page17">
+<h2>Ma Femme 💍</h2>
+<p>Aminata Diagne,  
+tu es l’amour de ma vie.</p>
+</div>
+
+<div class="page" id="page18">
+<h2>Je T’aime ❤️</h2>
+<p>Merci d’avoir eu un impact aussi immense dans ma vie.  
+Tu as changé mon monde.</p>
+</div>
+
+<div class="buttons">
+<button onclick="prevPage()">⬅ Retour</button>
+<button onclick="nextPage()">Suivant ➡</button>
+</div>
+
+</div>
+
+<script>
+let currentPage = 1;
+const totalPages = 18;
+
+function showPage(page){
+for(let i=1;i<=totalPages;i++){
+document.getElementById("page"+i).style.display="none";
+}
+document.getElementById("page"+page).style.display="block";
+}
+
+function nextPage(){
+if(currentPage < totalPages){
+currentPage++;
+showPage(currentPage);
+}
+if(currentPage === totalPages){
+setInterval(createRose,500);
+}
+}
+
+function prevPage(){
+if(currentPage > 1){
+currentPage--;
+showPage(currentPage);
+}
+}
+
+function createRose(){
+const rose=document.createElement("div");
+rose.classList.add("rose");
+rose.innerHTML="🌹";
+rose.style.left=Math.random()*100+"%";
+rose.style.animationDuration=(4+Math.random()*2)+"s";
+document.body.appendChild(rose);
+setTimeout(()=>{rose.remove();},6000);
+}
+
+showPage(currentPage);
+</script>
+
+</body>
+</html>
